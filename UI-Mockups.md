@@ -1,1 +1,1 @@
-UI mockups will go here :)
+![UI-Mockup](https://github.com/CMPUT301F20T12/BookFace/blob/main/UI-Mockup.png)
