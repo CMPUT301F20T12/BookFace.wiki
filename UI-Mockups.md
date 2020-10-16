@@ -1,4 +1,4 @@
-[UI-Mockup](https://github.com/CMPUT301F20T12/BookFace/blob/main/UI-Mockup.png)
+[UI-Mockup-PNG](https://github.com/CMPUT301F20T12/BookFace/blob/main/UI-Mockup.png)
 [UI-Mockup-PDF](https://github.com/CMPUT301F20T12/BookFace/blob/main/UI-Mockup.pdf)
 
 This is a URL to the image stored in the BookFace repository as UI-Mockup.png.
