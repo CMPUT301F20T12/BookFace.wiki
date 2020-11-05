@@ -1,4 +1,6 @@
 # Welcome to the BookFace wiki!
+Here you will find the names and CCIDs of all team members, project deliverables, and our sprint history
+
 ## The Team
 
 | Name            | CCID       |
