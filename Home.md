@@ -18,3 +18,7 @@
 
 ### Project Part 3
 - Updated UML diagram
+
+## Sprint History
+- [Sprint #1](https://github.com/CMPUT301F20T12/BookFace/milestone/1): October 22 - October 29
+- [Sprint #2](https://github.com/CMPUT301F20T12/BookFace/milestone/2): October 29 - November 5
