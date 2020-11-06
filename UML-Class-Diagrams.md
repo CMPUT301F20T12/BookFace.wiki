@@ -1,3 +1,7 @@
+_The class diagram is subject to change as the project is being developed._
+## As of Project Part 3 Submission
+
+## As of Project Part 2 Submission
 ![UML-Diagram](https://github.com/CMPUT301F20T12/BookFace/blob/main/ProjectUML.png)
 
 UML Class diagram, The methods in the anticipated classes are subject to change as the implementation is going to occur, might need some other arguments that haven't been mentioned in the diagram.
