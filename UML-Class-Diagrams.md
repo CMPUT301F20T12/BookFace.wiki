@@ -1,5 +1,10 @@
 _The class diagram is subject to change as the project is being developed._
 ## As of Project Part 3 Submission
+![UML Diagram proj part 3](https://user-images.githubusercontent.com/45130137/98328311-aa7eab80-1fb2-11eb-883d-4313b5978425.png)
+Changes include:
+* Comment to show that `User` class covers both borrower and owner
+* Added the activities we have so far
+* Added Android and external library classes that our classes depend on
 
 ## As of Project Part 2 Submission
 ![UML-Diagram](https://github.com/CMPUT301F20T12/BookFace/blob/main/ProjectUML.png)
