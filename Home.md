@@ -19,7 +19,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams#as-of-project-part-2-submission)
 
 ### Project Part 3
-- Updated UML diagram
+- [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams#as-of-project-part-3-submission)
 
 ## Sprint History
 - [Sprint #1](https://github.com/CMPUT301F20T12/BookFace/milestone/1): October 22 - October 29
