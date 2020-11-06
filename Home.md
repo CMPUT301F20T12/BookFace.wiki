@@ -15,8 +15,8 @@ Here you will find the names and CCIDs of all team members, project deliverables
 ## Project Deliverables
 ### Project Part 2
 - [Product backlog](https://github.com/CMPUT301F20T12/BookFace/projects/1)
-- [UI mockups](https://github.com/CMPUT301F20T12/BookFace/wiki/UI-Mockups)
-- [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams)
+- [UI mockups](https://github.com/CMPUT301F20T12/BookFace/wiki/UI-Mockups#as-of-project-part-2-submission)
+- [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams#as-of-project-part-2-submission)
 
 ### Project Part 3
 - Updated UML diagram
