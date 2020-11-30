@@ -45,7 +45,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 
 **Demonstration**
 - The demo video was prepared by Patricia, since she doesn't have an Android device to do the testing for various features that require a real device
-- [Link](https://drive.google.com/file/d/1pJ0QdJwdlpxCseV2Ne83w3ASFUeuq7f3/view?usp=sharing) to our demo video
+- [Link](https://drive.google.com/file/d/1QRuJfKJhW7WZqE368wfFG9xE6pQ-qGrG/view?usp=sharing) to our demo video
 
 ### Project Part 3
 **Addressing Feedback**
