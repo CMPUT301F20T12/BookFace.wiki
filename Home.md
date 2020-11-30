@@ -38,7 +38,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - See [here](https://github.com/CMPUT301F20T12/BookFace/wiki/UI-Mockups#as-of-project-part-4-submission) for the updated UI mockups for this checkpoint
 
 **Sprint Planning and Reviews**
-- Our sprint history can be found below under **Sprint History**
+- Our sprint history can be found below under [Sprint History](https://github.com/CMPUT301F20T12/BookFace/wiki#sprint-history)
 
 **Demonstration**
 - (Link) to our demo video
@@ -70,7 +70,7 @@ We modified the UML diagram to include dependencies on other classes such as `Lo
 - Our UI Mockups have not changed since Project Part 2
 
 **Sprint Planning and Reviews**
-- Our sprint history can be found below under **Sprint History**
+- Our sprint history can be found below under [Sprint History](https://github.com/CMPUT301F20T12/BookFace/wiki#sprint-history)
 
 ### Project Part 2
 - [Product backlog](https://github.com/CMPUT301F20T12/BookFace/projects/1)
@@ -78,7 +78,9 @@ We modified the UML diagram to include dependencies on other classes such as `Lo
 - [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams#as-of-project-part-2-submission)
 
 ## Sprint History
+**Project Part 3 Checkpoint**
 - [Sprint #1](https://github.com/CMPUT301F20T12/BookFace/milestone/1): October 22 - October 29
 - [Sprint #2](https://github.com/CMPUT301F20T12/BookFace/milestone/2): October 29 - November 5
+**Project Part 4 Checkpoint**
 - [Sprint #3](https://github.com/CMPUT301F20T12/BookFace/milestone/3): November 10 - November 19
 - [Sprint #4](https://github.com/CMPUT301F20T12/BookFace/milestone/4): November 20 - November 30
