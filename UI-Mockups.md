@@ -1,6 +1,7 @@
 _The UI mockups and storyboard is subject to change as the project is being developed._
 
 ## As of Project Part 4 Submission
+[UI-Mockup-Part4](https://github.com/CMPUT301F20T12/BookFace/blob/main/UI-Mockup-Part4.pdf)
 
 ## As of Project Part 3 Submission
 The UI mockups have not changed since Project Part 2.
