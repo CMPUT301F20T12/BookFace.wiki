@@ -16,13 +16,13 @@ Here you will find the names and CCIDs of all team members, project deliverables
 ### Project Part 4
 **Addressing Feedback**
 - Paul provided us feedback on our usage of Firestore and how we might be able to optimize it and make the code more readable and reusable. Unfortunately, we found it too difficult to do a refactor of our Firestore calls because we used it throughout the entire project and it was too late for us to refactor and test.
-- Paul also noted that the code documentation of the model classes can be improved. We worked on this by adding more javadoc comments to our classes.
+- Paul also noted that the code documentation of the model classes can be improved. We worked on this by adding more javadoc comments to our classes. The link to the compiled javadocs can be found under `Code Documentation`
 
 **Code Base of Prototype**
 - See `main` branch
 
 **Code Documentation**
-- Our code follows javadoc style documentation
+- Our code follows javadoc style documentation. The compiled docs can be found [here](https://github.com/CMPUT301F20T12/BookFace/tree/main/doc).
 
 **Test Cases**
 - We implemented junit test cases for our classes, and a few intent test cases for our activities, see in `main` branch
