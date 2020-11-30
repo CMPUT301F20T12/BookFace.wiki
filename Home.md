@@ -80,5 +80,5 @@ We modified the UML diagram to include dependencies on other classes such as `Lo
 ## Sprint History
 - [Sprint #1](https://github.com/CMPUT301F20T12/BookFace/milestone/1): October 22 - October 29
 - [Sprint #2](https://github.com/CMPUT301F20T12/BookFace/milestone/2): October 29 - November 5
-- [Sprint #3]
-- [Sprint #4]
+- [Sprint #3](https://github.com/CMPUT301F20T12/BookFace/milestone/3): November 10 - November 19
+- [Sprint #4](https://github.com/CMPUT301F20T12/BookFace/milestone/4): November 20 - November 30
