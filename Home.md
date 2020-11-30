@@ -25,7 +25,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - See `main` branch
 
 **Code Documentation**
-- Our code follows javadoc style documentation. The compiled docs can be found [here](https://github.com/CMPUT301F20T12/BookFace/tree/main/doc).
+- Our code follows javadoc style documentation. The compiled docs can be found [here](https://github.com/CMPUT301F20T12/BookFace/tree/main/doc/javadoc).
 
 **Test Cases**
 - We implemented junit test cases for our classes, and a few intent test cases for our activities, see in `main` branch
