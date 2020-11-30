@@ -47,6 +47,38 @@ We modified the UML diagram to include dependencies on other classes such as `Lo
 **Sprint Planning and Reviews**
 - Our sprint history can be found below
 
+### Project Part 4
+**Addressing Feedback**
+- Paul provided us feedback on our usage of Firestore and how we might be able to optimize it and make the code more readable and reusable. Unfortunately, we found it too difficult to do a refactor of our Firestore calls because we used it throughout the entire project and it was too late for us to refactor and test.
+- Paul also noted that the code documentation of the model classes can be improved. We worked on this by adding more javadoc comments to our classes.
+
+**Code Base of Prototype**
+- See `main` branch
+
+**Code Documentation**
+- Our code follows javadoc style documentation
+
+**Test Cases**
+- We implemented junit test cases for our classes, and a few intent test cases for our activities, see in `main` branch
+
+**Object-Oriented Design**
+- We modified the UML diagram to include the rest of our activities, as well as modifying any classes that might have changed since the last checkpoint.
+- [UML diagram](https://github.com/CMPUT301F20T12/BookFace/wiki/UML-Class-Diagrams#as-of-project-part-4-submission)
+
+**Product Backlog**
+- The product backlog is maintained under the [projects](https://github.com/CMPUT301F20T12/BookFace/projects/1) tab
+
+**User Interface Mockups and Storyboard Sequences**
+- See (link) for the updated UI mockups for this checkpoint
+
+**Sprint Planning and Reviews**
+- Our sprint history can be found below
+
+**Demonstration**
+- (Link) to our demo video
+
 ## Sprint History
 - [Sprint #1](https://github.com/CMPUT301F20T12/BookFace/milestone/1): October 22 - October 29
 - [Sprint #2](https://github.com/CMPUT301F20T12/BookFace/milestone/2): October 29 - November 5
+- [Sprint #3]
+- [Sprint #4]
