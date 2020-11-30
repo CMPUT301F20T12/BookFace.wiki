@@ -14,6 +14,9 @@ Here you will find the names and CCIDs of all team members, project deliverables
 
 ## Project Deliverables
 ### Project Part 4
+**Outstanding Features**
+- At this time we were not able to implement the push notifications story
+
 **Addressing Feedback**
 - Paul provided us feedback on our usage of Firestore and how we might be able to optimize it and make the code more readable and reusable. Unfortunately, we found it too difficult to do a refactor of our Firestore calls because we used it throughout the entire project and it was too late for us to refactor and test.
 - Paul also noted that the code documentation of the model classes can be improved. We worked on this by adding more javadoc comments to our classes. The link to the compiled javadocs can be found under `Code Documentation`
@@ -41,8 +44,8 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - Our sprint history can be found below under [Sprint History](https://github.com/CMPUT301F20T12/BookFace/wiki#sprint-history)
 
 **Demonstration**
-- The demo video was prepared by Patricia, since she doesn't have an Android device to do the testing for various features that require a real device.
-- (Link) to our demo video
+- The demo video was prepared by Patricia, since she doesn't have an Android device to do the testing for various features that require a real device
+- [Link](https://drive.google.com/file/d/1pJ0QdJwdlpxCseV2Ne83w3ASFUeuq7f3/view?usp=sharing) to our demo video
 
 ### Project Part 3
 **Addressing Feedback**
