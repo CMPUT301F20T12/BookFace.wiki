@@ -35,7 +35,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - The product backlog is maintained under the [projects](https://github.com/CMPUT301F20T12/BookFace/projects/1) tab
 
 **User Interface Mockups and Storyboard Sequences**
-- See (link) for the updated UI mockups for this checkpoint
+- See [here](https://github.com/CMPUT301F20T12/BookFace/wiki/UI-Mockups#as-of-project-part-4-submission) for the updated UI mockups for this checkpoint
 
 **Sprint Planning and Reviews**
 - Our sprint history can be found below under **Sprint History**
