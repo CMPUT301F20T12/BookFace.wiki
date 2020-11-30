@@ -41,6 +41,7 @@ Here you will find the names and CCIDs of all team members, project deliverables
 - Our sprint history can be found below under [Sprint History](https://github.com/CMPUT301F20T12/BookFace/wiki#sprint-history)
 
 **Demonstration**
+- The demo video was prepared by Patricia, since she doesn't have an Android device to do the testing for various features that require a real device.
 - (Link) to our demo video
 
 ### Project Part 3
