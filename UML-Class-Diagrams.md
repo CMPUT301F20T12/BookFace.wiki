@@ -1,6 +1,8 @@
 _The class diagram is subject to change as the project is being developed._
 ## As of Project Part 4 Submission
 ![UML Diagram proj part 4](https://user-images.githubusercontent.com/45130137/100593922-3e901a00-32b6-11eb-9b21-dd06472fff79.png)
+_Note:_ To view the high-res version of the photo, `right click > Open image in new tab`
+
 Changes include:
 * Added the rest of our activities, fragments, and dialogs
 * Modified any classes that may have changed since the last iteration of the diagram
